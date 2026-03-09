@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="dependenctInjection/dependenctInjection.csproj" />
+  <Project Path="ServiceContracts/ServiceContracts.csproj" />
+  <Project Path="Services/Services.csproj" />
+</Solution>

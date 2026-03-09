@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\aspNetCore\\dependenctInjection\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{30FD8512-4F83-45A6-9183-98D2A059E32A}|dependenctInjection\\dependenctInjection.csproj|c:\\aspnetcore\\dependenctinjection\\dependenctinjection\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30FD8512-4F83-45A6-9183-98D2A059E32A}|dependenctInjection\\dependenctInjection.csproj|solutionrelative:dependenctinjection\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30FD8512-4F83-45A6-9183-98D2A059E32A}|dependenctInjection\\dependenctInjection.csproj|c:\\aspnetcore\\dependenctinjection\\dependenctinjection\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30FD8512-4F83-45A6-9183-98D2A059E32A}|dependenctInjection\\dependenctInjection.csproj|solutionrelative:dependenctinjection\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FA511C2-C2B4-4936-8148-49F33381C3C9}|Services\\Services.csproj|c:\\aspnetcore\\dependenctinjection\\services\\citiesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FA511C2-C2B4-4936-8148-49F33381C3C9}|Services\\Services.csproj|solutionrelative:services\\citiesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A89DAEAC-39CC-4DEA-B55F-1EF0A319EDEB}|ServiceContracts\\ServiceContracts.csproj|c:\\aspnetcore\\dependenctinjection\\servicecontracts\\icitiesservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A89DAEAC-39CC-4DEA-B55F-1EF0A319EDEB}|ServiceContracts\\ServiceContracts.csproj|solutionrelative:servicecontracts\\icitiesservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\aspNetCore\\dependenctInjection\\dependenctInjection\\Program.cs",
+              "RelativeDocumentMoniker": "dependenctInjection\\Program.cs",
+              "ToolTip": "C:\\aspNetCore\\dependenctInjection\\dependenctInjection\\Program.cs",
+              "RelativeToolTip": "dependenctInjection\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T10:14:57.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ICitiesServices.cs",
+              "DocumentMoniker": "C:\\aspNetCore\\dependenctInjection\\ServiceContracts\\ICitiesServices.cs",
+              "RelativeDocumentMoniker": "ServiceContracts\\ICitiesServices.cs",
+              "ToolTip": "C:\\aspNetCore\\dependenctInjection\\ServiceContracts\\ICitiesServices.cs",
+              "RelativeToolTip": "ServiceContracts\\ICitiesServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T10:11:45.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CitiesService.cs",
+              "DocumentMoniker": "C:\\aspNetCore\\dependenctInjection\\Services\\CitiesService.cs",
+              "RelativeDocumentMoniker": "Services\\CitiesService.cs",
+              "ToolTip": "C:\\aspNetCore\\dependenctInjection\\Services\\CitiesService.cs",
+              "RelativeToolTip": "Services\\CitiesService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T10:07:20.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\aspNetCore\\dependenctInjection\\dependenctInjection\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "dependenctInjection\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\aspNetCore\\dependenctInjection\\dependenctInjection\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "dependenctInjection\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T09:34:48.079Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

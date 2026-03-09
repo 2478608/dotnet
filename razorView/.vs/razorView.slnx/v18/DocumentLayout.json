@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\aspNetCore\\razorView\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DA7F852B-F41A-4E89-B489-79BF2FD5E8CE}|razorView\\razorView.csproj|c:\\aspnetcore\\razorview\\razorview\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA7F852B-F41A-4E89-B489-79BF2FD5E8CE}|razorView\\razorView.csproj|solutionrelative:razorview\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA7F852B-F41A-4E89-B489-79BF2FD5E8CE}|razorView\\razorView.csproj|c:\\aspnetcore\\razorview\\razorview\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA7F852B-F41A-4E89-B489-79BF2FD5E8CE}|razorView\\razorView.csproj|solutionrelative:razorview\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA7F852B-F41A-4E89-B489-79BF2FD5E8CE}|razorView\\razorView.csproj|c:\\aspnetcore\\razorview\\razorview\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA7F852B-F41A-4E89-B489-79BF2FD5E8CE}|razorView\\razorView.csproj|solutionrelative:razorview\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA7F852B-F41A-4E89-B489-79BF2FD5E8CE}|razorView\\razorView.csproj|c:\\aspnetcore\\razorview\\razorview\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA7F852B-F41A-4E89-B489-79BF2FD5E8CE}|razorView\\razorView.csproj|solutionrelative:razorview\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\aspNetCore\\razorView\\razorView\\Models\\Person.cs",
+              "RelativeDocumentMoniker": "razorView\\Models\\Person.cs",
+              "ToolTip": "C:\\aspNetCore\\razorView\\razorView\\Models\\Person.cs",
+              "RelativeToolTip": "razorView\\Models\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T04:21:55.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\aspNetCore\\razorView\\razorView\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "razorView\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\aspNetCore\\razorView\\razorView\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "razorView\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-05T04:10:24.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\aspNetCore\\razorView\\razorView\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "razorView\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\aspNetCore\\razorView\\razorView\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "razorView\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T04:05:55.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\aspNetCore\\razorView\\razorView\\Program.cs",
+              "RelativeDocumentMoniker": "razorView\\Program.cs",
+              "ToolTip": "C:\\aspNetCore\\razorView\\razorView\\Program.cs",
+              "RelativeToolTip": "razorView\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T04:01:10.562Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\aspNetCore\\modelsBinding\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{272B7D02-FE62-4FB5-B905-AE80F8B231C9}|modelsBinding\\modelsBinding.csproj|c:\\aspnetcore\\modelsbinding\\modelsbinding\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{272B7D02-FE62-4FB5-B905-AE80F8B231C9}|modelsBinding\\modelsBinding.csproj|solutionrelative:modelsbinding\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{272B7D02-FE62-4FB5-B905-AE80F8B231C9}|modelsBinding\\modelsBinding.csproj|c:\\aspnetcore\\modelsbinding\\modelsbinding\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{272B7D02-FE62-4FB5-B905-AE80F8B231C9}|modelsBinding\\modelsBinding.csproj|solutionrelative:modelsbinding\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{272B7D02-FE62-4FB5-B905-AE80F8B231C9}|modelsBinding\\modelsBinding.csproj|c:\\aspnetcore\\modelsbinding\\modelsbinding\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{272B7D02-FE62-4FB5-B905-AE80F8B231C9}|modelsBinding\\modelsBinding.csproj|solutionrelative:modelsbinding\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\aspNetCore\\modelsBinding\\modelsBinding\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "modelsBinding\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\aspNetCore\\modelsBinding\\modelsBinding\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "modelsBinding\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T05:40:09.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\aspNetCore\\modelsBinding\\modelsBinding\\Program.cs",
+              "RelativeDocumentMoniker": "modelsBinding\\Program.cs",
+              "ToolTip": "C:\\aspNetCore\\modelsBinding\\modelsBinding\\Program.cs",
+              "RelativeToolTip": "modelsBinding\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T05:38:11.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\aspNetCore\\modelsBinding\\modelsBinding\\Models\\Person.cs",
+              "RelativeDocumentMoniker": "modelsBinding\\Models\\Person.cs",
+              "ToolTip": "C:\\aspNetCore\\modelsBinding\\modelsBinding\\Models\\Person.cs",
+              "RelativeToolTip": "modelsBinding\\Models\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T05:39:00.44Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

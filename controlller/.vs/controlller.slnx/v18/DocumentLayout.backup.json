@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\aspNetCore\\controlller\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{21FA0E14-0BB2-334F-FD2B-04D82FF10542}|controlller\\controlller.csproj|c:\\aspnetcore\\controlller\\controlller\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21FA0E14-0BB2-334F-FD2B-04D82FF10542}|controlller\\controlller.csproj|solutionrelative:controlller\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21FA0E14-0BB2-334F-FD2B-04D82FF10542}|controlller\\controlller.csproj|c:\\aspnetcore\\controlller\\controlller\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21FA0E14-0BB2-334F-FD2B-04D82FF10542}|controlller\\controlller.csproj|solutionrelative:controlller\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21FA0E14-0BB2-334F-FD2B-04D82FF10542}|controlller\\controlller.csproj|c:\\aspnetcore\\controlller\\controlller\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{21FA0E14-0BB2-334F-FD2B-04D82FF10542}|controlller\\controlller.csproj|solutionrelative:controlller\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\aspNetCore\\controlller\\controlller\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "controlller\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\aspNetCore\\controlller\\controlller\\Properties\\launchSettings.json",
+              "RelativeToolTip": "controlller\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-28T07:07:56.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\aspNetCore\\controlller\\controlller\\Program.cs",
+              "RelativeDocumentMoniker": "controlller\\Program.cs",
+              "ToolTip": "C:\\aspNetCore\\controlller\\controlller\\Program.cs",
+              "RelativeToolTip": "controlller\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T06:50:00.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\aspNetCore\\controlller\\controlller\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "controlller\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\aspNetCore\\controlller\\controlller\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "controlller\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T06:42:48.181Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

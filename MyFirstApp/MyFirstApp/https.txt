@@ -1,0 +1,36 @@
+var builder = WebApplication.CreateBuilder(args);
+var app = builder.Build();
+
+// 1. GET Request: Used to 'Retrieve' data
+// Demonstrating Query Strings and Response Headers
+app.MapGet("/greet", (HttpContext context) => 
+{
+    // Request: Reading a Query String (e.g., /greet?name=Gemini)
+    string name = context.Request.Query["name"].FirstOrDefault() ?? "Guest";
+
+    // Request Header: Checking who is calling (e.g., User-Agent)
+    string? userAgent = context.Request.Headers["User-Agent"];
+
+    // Response Header: Adding custom metadata
+    context.Response.Headers.Append("X-Custom-Greeting", "Welcome-to-the-API");
+
+    // Status Code: 200 OK is default, but we can be explicit
+    context.Response.StatusCode = 200;
+
+    return $"Hello {name}! Your browser is: {userAgent}";
+});
+
+// 2. POST Request: Used to 'Create' or 'Send' data
+// Demonstrating Request Body and different Status Codes
+app.MapPost("/submit", async (HttpContext context) => 
+{
+    // In a real scenario, you'd read the Request Body here
+    // For now, let's just acknowledge the receipt
+    
+    // Status Code: 201 Created (standard for successful POST)
+    context.Response.StatusCode = 201;
+
+    await context.Response.WriteAsync("Data received and resource created.");
+});
+
+app.Run();

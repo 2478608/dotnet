@@ -1,0 +1,32 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Asp core demo app</title>
+    <link href="~/StyleSheet.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="container">
+        <div class="navbar">
+            <div class="navbar-brand">Asp core app</div>
+            <ul>
+                <li><a href="/">home</a> </li>
+                <li><a href="about-company">about</a> </li>
+                <li><a href="contact-support">contact</a> </li>
+                <li><a href="products">all prod</a> </li>
+                <li><a href="search-products">search prod</a> </li>
+                <li><a href="order-products">order prod</a> </li>
+            </ul>
+        </div>
+
+        <div class="page-content">
+            @RenderBody()
+        </div>
+
+    </div>
+    <div>
+        
+    </div>
+</body>
+</html>

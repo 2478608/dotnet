@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\aspNetCore\\entityFramework\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{21AB9A7D-3611-4162-B012-2AB5E4751ED7}|simple\\simple.csproj|c:\\aspnetcore\\entityframework\\simple\\models\\dto\\updateproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21AB9A7D-3611-4162-B012-2AB5E4751ED7}|simple\\simple.csproj|solutionrelative:simple\\models\\dto\\updateproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21AB9A7D-3611-4162-B012-2AB5E4751ED7}|simple\\simple.csproj|c:\\aspnetcore\\entityframework\\simple\\models\\dto\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21AB9A7D-3611-4162-B012-2AB5E4751ED7}|simple\\simple.csproj|solutionrelative:simple\\models\\dto\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21AB9A7D-3611-4162-B012-2AB5E4751ED7}|simple\\simple.csproj|c:\\aspnetcore\\entityframework\\simple\\models\\dto\\createproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21AB9A7D-3611-4162-B012-2AB5E4751ED7}|simple\\simple.csproj|solutionrelative:simple\\models\\dto\\createproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21AB9A7D-3611-4162-B012-2AB5E4751ED7}|simple\\simple.csproj|c:\\aspnetcore\\entityframework\\simple\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21AB9A7D-3611-4162-B012-2AB5E4751ED7}|simple\\simple.csproj|solutionrelative:simple\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21AB9A7D-3611-4162-B012-2AB5E4751ED7}|simple\\simple.csproj|c:\\aspnetcore\\entityframework\\simple\\extensions\\productmappingextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21AB9A7D-3611-4162-B012-2AB5E4751ED7}|simple\\simple.csproj|solutionrelative:simple\\extensions\\productmappingextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21AB9A7D-3611-4162-B012-2AB5E4751ED7}|simple\\simple.csproj|c:\\aspnetcore\\entityframework\\simple\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21AB9A7D-3611-4162-B012-2AB5E4751ED7}|simple\\simple.csproj|solutionrelative:simple\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\aspNetCore\\entityFramework\\simple\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "simple\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\aspNetCore\\entityFramework\\simple\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "simple\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwEAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T10:20:28.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductMappingExtensions.cs",
+              "DocumentMoniker": "C:\\aspNetCore\\entityFramework\\simple\\Extensions\\ProductMappingExtensions.cs",
+              "RelativeDocumentMoniker": "simple\\Extensions\\ProductMappingExtensions.cs",
+              "ToolTip": "C:\\aspNetCore\\entityFramework\\simple\\Extensions\\ProductMappingExtensions.cs",
+              "RelativeToolTip": "simple\\Extensions\\ProductMappingExtensions.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAmwCAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T10:16:57.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UpdateProductDto.cs",
+              "DocumentMoniker": "C:\\aspNetCore\\entityFramework\\simple\\Models\\DTO\\UpdateProductDto.cs",
+              "RelativeDocumentMoniker": "simple\\Models\\DTO\\UpdateProductDto.cs",
+              "ToolTip": "C:\\aspNetCore\\entityFramework\\simple\\Models\\DTO\\UpdateProductDto.cs",
+              "RelativeToolTip": "simple\\Models\\DTO\\UpdateProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T10:30:32.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "C:\\aspNetCore\\entityFramework\\simple\\Models\\DTO\\ProductDto.cs",
+              "RelativeDocumentMoniker": "simple\\Models\\DTO\\ProductDto.cs",
+              "ToolTip": "C:\\aspNetCore\\entityFramework\\simple\\Models\\DTO\\ProductDto.cs",
+              "RelativeToolTip": "simple\\Models\\DTO\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T10:16:52.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\aspNetCore\\entityFramework\\simple\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "simple\\Models\\Product.cs",
+              "ToolTip": "C:\\aspNetCore\\entityFramework\\simple\\Models\\Product.cs",
+              "RelativeToolTip": "simple\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T10:16:49.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateProductDto.cs",
+              "DocumentMoniker": "C:\\aspNetCore\\entityFramework\\simple\\Models\\DTO\\CreateProductDto.cs",
+              "RelativeDocumentMoniker": "simple\\Models\\DTO\\CreateProductDto.cs",
+              "ToolTip": "C:\\aspNetCore\\entityFramework\\simple\\Models\\DTO\\CreateProductDto.cs",
+              "RelativeToolTip": "simple\\Models\\DTO\\CreateProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T10:18:50.095Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

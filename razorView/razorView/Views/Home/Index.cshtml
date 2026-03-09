@@ -1,0 +1,58 @@
+﻿@using razorView.Models;
+
+@{
+    string appTitle = "asp net core";
+
+    List<Person> people = new List<Person>()
+    {
+        new Person() { Name = "Alice", DOB = DateTime.Parse("2000-05-22") , PersonGender= Gender.Male},
+        new Person() { Name = "Bob",DOB = DateTime.Parse("1995-10-15")  , PersonGender = Gender.Female },
+        new Person() { Name = "susan",DOB = DateTime.Parse("2004-10-15")  , PersonGender = Gender.Female },
+    };
+
+    string mess = $@"<script>
+            alert('{people.Count}')
+        </script>
+        ";
+}
+
+
+@functions{
+    double? GetAge(DateTime? DOB)
+    {
+        if (DOB.HasValue)
+        {
+            return Math.Round((DateTime.Now - DOB.Value).TotalDays / 365.25);
+        }
+         
+            return null; 
+    }
+}
+
+
+
+
+
+<!DOCTYPE html>
+<html  >
+    <head>
+        <title>ASP net core @appTitle </title>
+        <meta  charset="utf-8"/>
+    </head>
+    <body>
+        <h1>Welcome</h1>
+     @foreach(Person p in people)
+        {
+            <div>
+                @p.Name - 
+                @p.DOB?.ToString("MM/dd/yyyy") - 
+                 Age: @GetAge(p.DOB) - 
+                @p.PersonGender
+            </div>
+        }
+
+        @Html.Raw(mess)
+         
+
+    </body>
+</html>

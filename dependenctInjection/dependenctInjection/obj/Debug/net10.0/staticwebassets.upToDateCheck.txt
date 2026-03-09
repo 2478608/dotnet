@@ -1,0 +1,2 @@
+C:\aspNetCore\dependenctInjection\dependenctInjection\wwwroot\StyleSheet.css
+wwwroot\StyleSheet.css

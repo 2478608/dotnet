@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\aspNetCore\\MyFirstApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B9FEBF69-434E-73F2-CB32-715EFC648C6E}|MyFirstApp\\MyFirstApp.csproj|c:\\aspnetcore\\myfirstapp\\myfirstapp\\custommiddleware\\hellocustommiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9FEBF69-434E-73F2-CB32-715EFC648C6E}|MyFirstApp\\MyFirstApp.csproj|solutionrelative:myfirstapp\\custommiddleware\\hellocustommiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9FEBF69-434E-73F2-CB32-715EFC648C6E}|MyFirstApp\\MyFirstApp.csproj|c:\\aspnetcore\\myfirstapp\\myfirstapp\\custommiddleware\\mycustomemiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9FEBF69-434E-73F2-CB32-715EFC648C6E}|MyFirstApp\\MyFirstApp.csproj|solutionrelative:myfirstapp\\custommiddleware\\mycustomemiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9FEBF69-434E-73F2-CB32-715EFC648C6E}|MyFirstApp\\MyFirstApp.csproj|c:\\aspnetcore\\myfirstapp\\myfirstapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9FEBF69-434E-73F2-CB32-715EFC648C6E}|MyFirstApp\\MyFirstApp.csproj|solutionrelative:myfirstapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HelloCustomMiddleware.cs",
+              "DocumentMoniker": "C:\\aspNetCore\\MyFirstApp\\MyFirstApp\\CustomMiddleware\\HelloCustomMiddleware.cs",
+              "RelativeDocumentMoniker": "MyFirstApp\\CustomMiddleware\\HelloCustomMiddleware.cs",
+              "ToolTip": "C:\\aspNetCore\\MyFirstApp\\MyFirstApp\\CustomMiddleware\\HelloCustomMiddleware.cs*",
+              "RelativeToolTip": "MyFirstApp\\CustomMiddleware\\HelloCustomMiddleware.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T04:01:13.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyCustomeMiddleware.cs",
+              "DocumentMoniker": "C:\\aspNetCore\\MyFirstApp\\MyFirstApp\\CustomMiddleware\\MyCustomeMiddleware.cs",
+              "RelativeDocumentMoniker": "MyFirstApp\\CustomMiddleware\\MyCustomeMiddleware.cs",
+              "ToolTip": "C:\\aspNetCore\\MyFirstApp\\MyFirstApp\\CustomMiddleware\\MyCustomeMiddleware.cs",
+              "RelativeToolTip": "MyFirstApp\\CustomMiddleware\\MyCustomeMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T03:25:49.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\aspNetCore\\MyFirstApp\\MyFirstApp\\Program.cs",
+              "RelativeDocumentMoniker": "MyFirstApp\\Program.cs",
+              "ToolTip": "C:\\aspNetCore\\MyFirstApp\\MyFirstApp\\Program.cs",
+              "RelativeToolTip": "MyFirstApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T09:10:24.733Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

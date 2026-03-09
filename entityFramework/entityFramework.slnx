@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="entityFramework/entityFramework.csproj" />
+  <Project Path="major/major.csproj" Id="683a2672-a20d-4863-a739-262ec875920a" />
+  <Project Path="simple/simple.csproj" Id="21ab9a7d-3611-4162-b012-2ab5e4751ed7" />
+</Solution>
